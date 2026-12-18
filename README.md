@@ -9,5 +9,5 @@
 - 方向：多端开发、AI 应用
 
 ## 代表项目
-- [uni-app-vapor](https://github.com/CaptainFishHead/uni-app-vapor) — uni-app X 全端开发模板，Vue 3 + TypeScript + Vapor Only，一套代码覆盖 iOS / 安卓 / 鸿蒙 / Web / 小程序
-- [invisible-guardian](https://github.com/CaptainFishHead/invisible-guardian) — Vue 3 + TypeScript 生存游戏剧情 Demo，含剧情播放、分支选择、属性面板与历史回溯
+- [uni-app-vapor](https://github.com/CaptainFrontend/uni-app-vapor) — uni-app X 全端开发模板，Vue 3 + TypeScript + Vapor Only，一套代码覆盖 iOS / 安卓 / 鸿蒙 / Web / 小程序
+- [invisible-guardian](https://github.com/CaptainFrontend/invisible-guardian) — Vue 3 + TypeScript 生存游戏剧情 Demo，含剧情播放、分支选择、属性面板与历史回溯
